@@ -3,8 +3,10 @@ AppTicketEscuela - Gestión de Mantenimiento Escolar
 Aplicación móvil nativa desarrollada en Kotlin y Jetpack Compose para optimizar el reporte, seguimiento y resolución de fallas de infraestructura y equipamiento en el Colegio Escritora Marcela Paz E-764 (San Bernardo, Región Metropolitana).
 
 Enlaces del Proyecto:
--Tablero de Gestión Ágil (Trello): Ver Tablero en Trello (Reemplazar con el enlace público del tablero)
+-Tablero de Gestión Ágil (Trello): https://trello.com/invite/b/6adfb91101c6990b1f441e0d/ATTI5e1b0b431acc70094823560ddf5bbe468108D09F/desarrollo-de-aplicaciones-moviles
+
 -API Backend en Producción (Render): https://mpaz-tickets-api.onrender.com/
+
 -Endpoint de Tickets (JSON): https://mpaz-tickets-api.onrender.com/api/tickets
 
 Características Principales
@@ -34,7 +36,6 @@ Arquitectura y Tecnologías
 | **Manejo de Imágenes** | Coil + ExifInterface + Base64 | Renderizado eficiente y rotación automática |
 | **Backend REST** | Java + Spring Boot + JPA | Servidor API alojado en Render |
 | **Pruebas y Build** | JUnit 4 + APK Firmado (`.jks`) | Pruebas unitarias y empaquetado de producción |
-
 
 
 Estructura del Proyecto Android
