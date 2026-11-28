@@ -52,7 +52,7 @@ app/src/main/java/com/example/appticketescuela/
 │   ├── LoginScreen.kt       # Pantalla de autenticación por roles (Docente / Admin)
 │   └── TicketScreen.kt      # Panel principal, KPIs, filtros, cámara y sincronización
 └── MainActivity.kt          # Punto de entrada y navegación de la aplicación
-
+```
 Instalación y Ejecución
 
 1Clonar este repositorio:
