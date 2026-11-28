@@ -65,7 +65,7 @@ class TicketUnitTest {
         val feriado = FeriadoChileDto(
             fecha = "2026-12-08",
             nombreLocal = "Inmaculada Concepción",
-            nombreInternacional = "Immaculate Conception"
+            nombreIngles = "Immaculate Conception"
         )
 
         assertEquals("2026-12-08", feriado.fecha)
