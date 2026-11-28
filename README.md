@@ -66,3 +66,7 @@ Equipo de Desarrollo:
 
 Cristóbal — Desarrollo Frontend Compose, Integración de Cámara/EXIF, Sincronización Base64 y Despliegue Render.
 Javier  — Arquitectura Backend Spring Boot, Pruebas Unitarias, Control de Versiones y Documentación.
+
+
+Pruebas Unitarias:
+<img width="1917" height="380" alt="image" src="https://github.com/user-attachments/assets/25fd35d0-824c-4eaa-b0b8-70f9f73077c1" />
