@@ -39,7 +39,7 @@ Arquitectura y Tecnologías
 
 
 Estructura del Proyecto Android
-
+```text
 app/src/main/java/com/example/appticketescuela/
 ├── data/
 │   ├── AppDatabase.kt       # Configuración de la base de datos Room
