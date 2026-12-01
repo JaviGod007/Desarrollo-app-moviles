@@ -70,3 +70,7 @@ Javier  — Arquitectura Backend Spring Boot, Pruebas Unitarias, Control de Vers
 
 Pruebas Unitarias:
 <img width="1917" height="380" alt="image" src="https://github.com/user-attachments/assets/25fd35d0-824c-4eaa-b0b8-70f9f73077c1" />
+
+APK Firmado Y Su llave_escuela.jks:
+<img width="433" height="247" alt="image" src="https://github.com/user-attachments/assets/f97d6fd2-5435-4ab9-8fb0-b9141f75f3ee" />
+
